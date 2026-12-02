@@ -1,0 +1,4 @@
+{
+  "migration-notes.js": "const sdk = '@blockfrost/blockfrost-js';\nconst endpoint = 'https://cardano-preview.blockfrost.io/api/v0';\nconst ipfs = 'https://ipfs.blockfrost.io/api/v0';\nconst identity = { project_id: 'fictional-example-only' };\nconst oldHook = 'Blockfrost webhook integration';\nconst evaluationPath = '/tx/evaluate';",
+  "unrelated.js": "const webhook = 'some other vendor';\nconst project_id = 'unrelated field';"
+}
